@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Вакансия: специалист по дизайну цифровых музеев | Mattee</title>
+<link rel="stylesheet" href="reset.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<main class="site-frame">
+  <div class="content-shell">
+
+    <topbar class="topbar">
+      <a class="brand-mark" href="./index.html" aria-label="Mattee — главная">
+        <svg width="58" height="26" viewBox="0 0 58 26" fill="none" aria-hidden="true">
+          <rect x="4" y="1" width="4" height="24" rx="2" fill="#131316"/>
+          <text x="10" y="21" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="900" fill="#131316">DC</text>
+          <rect x="15.5" y="8" width="7.5" height="7.5" rx="1.5" fill="#131316" transform="rotate(18 19 12)"/>
+        </svg>
+      </a>
+      <main-nav class="main-nav">
+        <a href="#vacancy">Вакансии</a>
+        <a href="#publish">Работодателям</a>
+      </main-nav>
+      <button class="publish-action" data-toast="Форма публикации появится после запуска сервиса">Опубликовать</button>
+      <button class="menu-trigger" id="menu-trigger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </topbar>
+
+    <div class="breadcrumbs">
+      <a href="#vacancy">Вакансии</a><span class="crumb-divider">/</span>
+      <a href="#company">Вконтакте</a><span class="crumb-divider">/</span>
+      <span class="crumb-current crumb-divider"></span><span class="crumb-current">Специалист по дизайну цифровых музеев</span>
+    </div>
+
+    <div class="mobile-heading">Художник концепт-арта</div>
+
+    <div class="vacancy-heading">
+      <div class="employer-label">Вконтакте</div>
+      <h1>Специалист по дизайну цифровых музеев</h1>
+    </div>
+
+    <div class="vacancy-meta">
+      <span class="meta-chip salary-chip">60 000 - 70 000 ₽</span>
+      <span class="meta-chip type-chip">Стажировка</span>
+      <span class="publish-date">Опубликована 3 дня назад</span>
+    </div>
+
+    <div class="content-grid">
+
+      <div class="sidebar">
+        <div class="info-card">
+          <h3>Отклик</h3>
+          <button class="action-button action-main" data-toggle="Отклик отправлен">Откликнуться</button>
+          <button class="action-button action-secondary" data-toggle="Жалоба отправлена">Пожаловаться</button>
+        </div>
+
+        <div class="info-card" id="company">
+          <div class="employer-head">
+            <span class="employer-symbol">vk</span>
+            <h3>ВКонтакте</h3>
+          </div>
+          <p class="employer-about">Универсальное средство для общения и поиска друзей и одноклассников, которым ежедневно пользуются десятки миллионов человек.</p>
+          <button class="action-button action-secondary" data-toast="Сайт компании: vk.company">Сайт компании</button>
+        </div>
+      </div>
+
+      <div class="vacancy-content" id="vacancy">
+        <section>
+          <h3>Какие задачи нужно выполнять?</h3>
+          <ul>
+            <li>Создание концепций и дизайна новых музеев и выставок;</li>
+            <li>Посещение музеев Москвы с целью выявления возможностей для добавления иммерсивных средств в экспозициях;</li>
+            <li>Сопровождение процесса продаж цифровой техники (голограммы, интерактивные бинокли и др.);</li>
+            <li>Подготовка презентаций, постов в социальных сетях;</li>
+            <li>Подготовка писем для организаций и музеев.</li>
+          </ul>
+        </section>
+        <section>
+          <h3>Что мы требуем?</h3>
+          <ul>
+            <li>Образование в области digital creativity</li>
+          </ul>
+        </section>
+        <section>
+          <h3>Какие условия?</h3>
+          <ul>
+            <li>Зарплата 150 тысяч в месяц;</li>
+            <li>Частично удалённый формат занятости</li>
+          </ul>
+        </section>
+      </div>
+
+    </div>
+
+  </div>
+
+  <site-footer class="site-footer" id="publish">
+    <div class="footer-primary">
+      <div class="footer-brand">
+        <span class="footer-name">Mattee</span>
+        <button class="footer-publish" data-toast="Форма публикации появится после запуска сервиса">Опубликовать вакансию</button>
+      </div>
+      <div class="copyright">© 2025</div>
+    </div>
+    <div class="footer-nav">
+      <a href="#vacancy">Вакансии</a>
+      <a href="#publish">Работодателям</a>
+      <a href="https://t.me/mattee_jobs" target="_blank" rel="noopener">Telegram</a>
+      <a href="mailto:support@mattee.ru">Техподдержка</a>
+    </div>
+  </site-footer>
+</div>
+
+<div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+  <div class="mobile-menu__panel">
+    <button class="mobile-menu__close" id="menuClose" aria-label="Закрыть меню">✕</button>
+    <a href="#vacancy" data-close>Вакансии</a>
+    <a href="#publish" data-close>Работодателям</a>
+    <a href="https://t.me/mattee_jobs" target="_blank" rel="noopener">Telegram</a>
+    <a href="mailto:support@mattee.ru">Техподдержка</a>
+    <button class="mobile-menu__publish" data-close data-toast="Форма публикации появится после запуска сервиса">Опубликовать вакансию</button>
+  </div>
+</div>
+
+<div class="notice" id="notice" role="status"></div>
+
+<script>
+(() => {
+  const notice = document.getElementById('notice');
+  const menuLayer = document.getElementById('mobile-menu');
+  const menuButton = document.getElementById('menu-trigger');
+  const closeButton = document.getElementById('menuClose');
+  let noticeTimeout;
+
+  const showNotice = (message) => {
+    notice.textContent = message;
+    notice.classList.add('show');
+    window.clearTimeout(noticeTimeout);
+    noticeTimeout = window.setTimeout(() => {
+      notice.classList.remove('show');
+    }, 2200);
+  };
+
+  document.querySelectorAll('[data-toast]').forEach((button) => {
+    button.addEventListener('click', () => {
+      showNotice(button.dataset.toast);
+    });
+  });
+
+  document.querySelectorAll('[data-toggle]').forEach((button) => {
+    const initialLabel = button.textContent.trim();
+    const completedLabel = button.dataset.toggle;
+    let selected = false;
+
+    button.addEventListener('click', () => {
+      selected = !selected;
+      button.textContent = selected ? completedLabel : initialLabel;
+      button.classList.toggle('done', selected);
+    });
+  });
+
+  const setMenuState = (isOpen) => {
+    menuLayer.classList.toggle('open', isOpen);
+    menuLayer.setAttribute('aria-hidden', String(!isOpen));
+    menuButton.setAttribute('aria-expanded', String(isOpen));
+  };
+
+  menuButton.addEventListener('click', () => setMenuState(true));
+  closeButton.addEventListener('click', () => setMenuState(false));
+
+  menuLayer.addEventListener('click', (event) => {
+    if (event.target === menuLayer) setMenuState(false);
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape') setMenuState(false);
+  });
+
+  menuLayer.querySelectorAll('[data-close]').forEach((item) => {
+    item.addEventListener('click', () => setMenuState(false));
+  });
+})();
+</script>
+
+</body>
+</html>
